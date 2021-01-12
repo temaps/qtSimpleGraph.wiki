@@ -9,7 +9,7 @@
 * (x2, y2) - координаты правого нижнего угла прямоугольника.
 
 # Примеры
-`Ellipse(25, 0, 175, 200);` - эллипс (если не указаны параметры, то нарисованная [чёрной](https://github.com/temaps/qtSimpleGraph/wiki/%D0%A6%D0%B2%D0%B5%D1%82%D0%B0) сплошной [линией](https://github.com/temaps/qtSimpleGraph/wiki/%D0%9B%D0%B8%D0%BD%D0%B8%D1%8F) толщиной 1) вписанный в [прямоугольник](https://github.com/temaps/qtSimpleGraph/wiki/%D0%9F%D1%80%D1%8F%D0%BC%D0%BE%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA), для которого указаны в скобках координаты верхней левой и правой нижней вершины.
+`Ellipse(25, 0, 175, 200);` - эллипс (если не указаны параметры, то нарисован [чёрной](https://github.com/temaps/qtSimpleGraph/wiki/%D0%A6%D0%B2%D0%B5%D1%82%D0%B0) сплошной [линией](https://github.com/temaps/qtSimpleGraph/wiki/%D0%9B%D0%B8%D0%BD%D0%B8%D1%8F) толщиной 1) вписанный в [прямоугольник](https://github.com/temaps/qtSimpleGraph/wiki/%D0%9F%D1%80%D1%8F%D0%BC%D0%BE%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA), для которого указаны в скобках координаты верхней левой и правой нижней вершины.
 ```cpp
 #include "qtsgraph.h"
 
