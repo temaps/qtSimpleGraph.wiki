@@ -29,7 +29,7 @@ void QTSGraph::PaintBox()
     OutTextXY(100, 100, "Тест 1");
 
     SetColor(clRed); //Цвет текста красный
-    OutTextXY(150, 150, "Тест 2");
+    OutTextXY(150, 150, "Тест 2"); // По умолчанию используется шрифт семейства serif размера 10
 
     SetColor(clBlue); //Цвет текста синий
     /*
